@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f4f6fb">
-    <title>Спряжения — είμαι</title>
+    <title>Спряжения</title>
     <style>
       * { box-sizing: border-box; }
       body { margin: 0; min-height: 100svh; font-family: system-ui, sans-serif; background: #f4f6fb; color: #17213a; }
@@ -23,28 +23,46 @@
       .card.wrong { background: #fff0ef; border-color: #d65c53; }
       button:focus-visible { outline: 3px solid #5263df; outline-offset: 3px; }
       #message { min-height: 48px; margin: 20px 0 8px; line-height: 1.5; }
-      #restart { width: 100%; padding: 15px; border: 0; border-radius: 14px; background: #243658; color: white; }
+      #restart, #next { width: 100%; padding: 15px; border: 0; border-radius: 14px; background: #243658; color: white; }
       @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
     </style>
   </head>
   <body>
     <main>
       <p class="eyebrow">НОВОГРЕЧЕСКИЙ · СПРЯЖЕНИЯ</p>
-      <h1 lang="el">είμαι <span style="font-size: 1.25rem; font-weight: 400; color: #566580">— быть</span></h1>
-      <p class="subtitle">Past continuous · Παρατατικός<br>Выберите две карточки, чтобы составить пару.</p>
+      <h1 id="verb" lang="el">Спряжения</h1>
+      <p class="subtitle"><span id="tense">Загрузка базы…</span><br>Выберите две карточки, чтобы составить пару.</p>
       <div class="progress"><span>Найдите все пары</span><strong id="progress">0 / 6</strong></div>
       <div class="board">
         <div class="column" id="pronouns"><p class="label">Местоимения</p></div>
         <div class="column" id="forms"><p class="label">Формы глагола</p></div>
       </div>
       <p id="message" role="status" aria-live="polite">Выберите местоимение и форму глагола.</p>
-      <button id="restart" type="button">Перемешать и начать заново</button>
+      <button id="next" type="button" hidden>Следующий</button>
+      <button id="restart" type="button" disabled>Перемешать и начать заново</button>
     </main>
     <script>
-      const pairs = [
-        ['εγώ', 'ήμουν'], ['εσύ', 'ήσουν'], ['αυτός / αυτή / αυτό', 'ήταν'],
-        ['εμείς', 'ήμαστε'], ['εσείς', 'ήσαστε'], ['αυτοί / αυτές / αυτά', 'ήταν']
-      ];
+      const pronouns = ['εγώ', 'εσύ', 'αυτός / αυτή / αυτό', 'εμείς', 'εσείς', 'αυτοί / αυτές / αυτά'];
+      const tenseNames = {
+        present: 'Настоящее · Ενεστώτας',
+        imperfect: 'Прошедшее длительное · Παρατατικός',
+        aorist: 'Прошедшее простое · Αόριστος',
+        future: 'Будущее · Μέλλοντας'
+      };
+      let verbs = [];
+      let currentVerb = null;
+      let pairs = [];
+      function nextExercise() {
+        const candidates = verbs.filter(verb => verb.id !== currentVerb?.id);
+        currentVerb = shuffle(candidates.length ? candidates : verbs)[0];
+        const tense = shuffle(Object.keys(currentVerb.forms))[0];
+        // One recorded variant per person keeps identical cards interchangeable.
+        pairs = pronouns.map((pronoun, index) => [pronoun, currentVerb.forms[tense][index][0]]);
+        document.getElementById('verb').textContent = currentVerb.lemma;
+        document.getElementById('tense').textContent = tenseNames[tense];
+        document.title = `Спряжения — ${currentVerb.lemma}`;
+        start();
+      }
       let selected = { pronouns: null, forms: null };
       let matched = 0;
       function shuffle(items) {
@@ -76,12 +94,19 @@
         }
         selected = { pronouns: null, forms: null };
         if (correct) matched++;
+        if (matched === 6) {
+          document.getElementById('restart').hidden = true;
+          document.getElementById('next').hidden = false;
+          document.getElementById('next').focus();
+        }
         document.getElementById('progress').textContent = `${matched} / 6`;
         document.getElementById('message').textContent = matched === 6
           ? 'Отлично! Все 6 пар найдены.'
           : correct ? 'Верно! Найдите следующую пару.' : 'Эти карточки не подходят. Попробуйте ещё раз.';
       }
       function start() {
+        document.getElementById('next').hidden = true;
+        document.getElementById('restart').hidden = false;
         selected = { pronouns: null, forms: null };
         matched = 0;
         for (const side of ['pronouns', 'forms']) {
@@ -102,8 +127,42 @@
         document.getElementById('progress').textContent = '0 / 6';
         document.getElementById('message').textContent = 'Выберите местоимение и форму глагола.';
       }
-      document.getElementById('restart').addEventListener('click', start);
-      start();
+      document.getElementById('restart').addEventListener('click', () => { if (pairs.length) start(); });
+      document.getElementById('next').addEventListener('click', () => {
+        nextExercise();
+        document.querySelector('#pronouns button').focus();
+      });
+      async function loadVerbs() {
+        const restart = document.getElementById('restart');
+        restart.disabled = true;
+        try {
+          const response = await fetch('./data/verbs.json');
+          if (!response.ok) throw new Error('Failed to load verbs');
+          const data = await response.json();
+          verbs = data.verbs.map(verb => ({
+            ...verb,
+            forms: Object.fromEntries(Object.entries(verb.forms).filter(([tense, rows]) =>
+              tenseNames[tense] && rows.length === 6 && rows.every(variants =>
+                Array.isArray(variants) && variants.length && variants.every(form => typeof form === 'string' && form.trim())
+              )
+            ))
+          })).filter(verb => Object.keys(verb.forms).length);
+          if (!verbs.length || data.person_order.join(',') !== '1sg,2sg,3sg,1pl,2pl,3pl') {
+            throw new Error('Invalid verb data');
+          }
+          restart.textContent = 'Перемешать и начать заново';
+          restart.onclick = null;
+          nextExercise();
+        } catch (error) {
+          document.getElementById('tense').textContent = 'База недоступна';
+          document.getElementById('message').textContent = 'Не удалось загрузить глаголы. Попробуйте ещё раз.';
+          restart.textContent = 'Повторить загрузку';
+          restart.onclick = loadVerbs;
+        } finally {
+          restart.disabled = false;
+        }
+      }
+      loadVerbs();
     </script>
   </body>
 </html>
