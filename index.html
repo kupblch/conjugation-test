@@ -57,7 +57,10 @@
         currentVerb = shuffle(candidates.length ? candidates : verbs)[0];
         const tense = shuffle(Object.keys(currentVerb.forms))[0];
         // One recorded variant per person keeps identical cards interchangeable.
-        pairs = pronouns.map((pronoun, index) => [pronoun, currentVerb.forms[tense][index][0]]);
+        pairs = pronouns.flatMap((pronoun, index) => {
+          const variants = currentVerb.forms[tense][index];
+          return variants.length ? [[pronoun, variants[0]]] : [];
+        });
         document.getElementById('verb').textContent = currentVerb.lemma;
         document.getElementById('tense').textContent = tenseNames[tense];
         document.title = `Спряжения — ${currentVerb.lemma}`;
@@ -94,14 +97,14 @@
         }
         selected = { pronouns: null, forms: null };
         if (correct) matched++;
-        if (matched === 6) {
+        if (matched === pairs.length) {
           document.getElementById('restart').hidden = true;
           document.getElementById('next').hidden = false;
           document.getElementById('next').focus();
         }
-        document.getElementById('progress').textContent = `${matched} / 6`;
-        document.getElementById('message').textContent = matched === 6
-          ? 'Отлично! Все 6 пар найдены.'
+        document.getElementById('progress').textContent = `${matched} / ${pairs.length}`;
+        document.getElementById('message').textContent = matched === pairs.length
+          ? 'Отлично! Все пары найдены.'
           : correct ? 'Верно! Найдите следующую пару.' : 'Эти карточки не подходят. Попробуйте ещё раз.';
       }
       function start() {
@@ -124,7 +127,7 @@
             column.append(card);
           }
         }
-        document.getElementById('progress').textContent = '0 / 6';
+        document.getElementById('progress').textContent = `0 / ${pairs.length}`;
         document.getElementById('message').textContent = 'Выберите местоимение и форму глагола.';
       }
       document.getElementById('restart').addEventListener('click', () => { if (pairs.length) start(); });
@@ -142,8 +145,9 @@
           verbs = data.verbs.map(verb => ({
             ...verb,
             forms: Object.fromEntries(Object.entries(verb.forms).filter(([tense, rows]) =>
-              tenseNames[tense] && rows.length === 6 && rows.every(variants =>
-                Array.isArray(variants) && variants.length && variants.every(form => typeof form === 'string' && form.trim())
+              tenseNames[tense] && Array.isArray(rows) && rows.length === 6 &&
+              rows.some(variants => Array.isArray(variants) && variants.length) && rows.every(variants =>
+                Array.isArray(variants) && variants.every(form => typeof form === 'string' && form.trim())
               )
             ))
           })).filter(verb => Object.keys(verb.forms).length);
