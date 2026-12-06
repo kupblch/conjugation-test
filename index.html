@@ -7,6 +7,7 @@
     <title>Спряжения</title>
     <style>
       * { box-sizing: border-box; }
+      [hidden] { display: none !important; }
       body { margin: 0; min-height: 100svh; font-family: system-ui, sans-serif; background: #f4f6fb; color: #17213a; }
       main { max-width: 560px; margin: auto; padding: max(32px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom)); }
       .eyebrow { color: #566580; font-size: .875rem; margin: 0 0 8px; }
@@ -28,13 +29,43 @@
       .card.wrong { background: #fff0ef; border-color: #d65c53; }
       button:focus-visible { outline: 3px solid #5263df; outline-offset: 3px; }
       #message { min-height: 48px; margin: 20px 0 8px; line-height: 1.5; }
-      #restart, #next { width: 100%; padding: 15px; border: 0; border-radius: 14px; background: #243658; color: white; }
+      #begin, #retry, #restart, #next { width: 100%; padding: 15px; border: 0; border-radius: 14px; background: #243658; color: white; }
+      button:disabled { opacity: .5; cursor: default; }
+      fieldset { margin: 0 0 24px; padding: 0; border: 0; }
+      legend { margin-bottom: 12px; font-size: 1.15rem; font-weight: 650; }
+      .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .choice { display: flex; align-items: center; gap: 10px; padding: 14px 12px; border: 2px solid #dfe4ef; border-radius: 14px; background: white; cursor: pointer; }
+      .choice:has(input:checked) { border-color: #5263df; background: #e9edff; }
+      .choice input { width: 20px; height: 20px; margin: 0; flex-shrink: 0; accent-color: #5263df; }
+      .choice small { display: block; margin-top: 3px; color: #566580; line-height: 1.4; }
+      #tense-choices { grid-template-columns: 1fr; }
+      #selection-status { color: #566580; line-height: 1.5; }
+      #change-selection { margin-bottom: 24px; padding: 8px 0; border: 0; background: none; color: #5263df; }
       @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
     </style>
   </head>
   <body>
     <main>
       <p class="eyebrow">НОВОГРЕЧЕСКИЙ · СПРЯЖЕНИЯ</p>
+      <section id="setup" aria-labelledby="setup-title">
+        <h1 id="setup-title" tabindex="-1">Что будем учить?</h1>
+        <p class="subtitle">Выберите группы глаголов и времена для тренировки.</p>
+        <form id="selection-form">
+          <fieldset id="selection-fields" disabled>
+            <legend>Группы глаголов (ομάδα)</legend>
+            <div class="choices" id="group-choices"></div>
+          </fieldset>
+          <fieldset id="tense-fields" disabled>
+            <legend>Времена (χρόνος)</legend>
+            <div class="choices" id="tense-choices"></div>
+          </fieldset>
+          <p id="selection-status" role="status" aria-live="polite">Загрузка базы…</p>
+          <button id="begin" type="submit" disabled>Начать</button>
+          <button id="retry" type="button" hidden>Повторить загрузку</button>
+        </form>
+      </section>
+      <section id="exercise" hidden aria-label="Тренировка">
+      <button id="change-selection" type="button">← Изменить выбор</button>
       <div class="verb-heading">
         <h1 id="verb" lang="el">Спряжения</h1>
         <button id="show-translation" type="button" aria-controls="translation" aria-expanded="false" hidden>показать перевод</button>
@@ -50,6 +81,7 @@
       <p id="message" role="status" aria-live="polite">Выберите местоимение и форму глагола.</p>
       <button id="next" type="button" hidden>Следующий</button>
       <button id="restart" type="button" disabled>Перемешать и начать заново</button>
+      </section>
     </main>
     <script>
       const pronouns = ['εγώ', 'εσύ', 'αυτός / αυτή / αυτό', 'εμείς', 'εσείς', 'αυτοί / αυτές / αυτά'];
@@ -59,13 +91,80 @@
         aorist: 'Прошедшее простое · Αόριστος',
         future: 'Будущее · Μέλλοντας'
       };
+      const groupNames = {
+        A: '-ω, -εις, -ει', B1: '-άω / -ώ, -άς', B2: '-ώ, -είς, -εί',
+        PA: '-ομαι, -εσαι', PB: '-ιέμαι, -ούμαι, -άμαι, -ώμαι', SPECIAL: 'Особые модели'
+      };
       let verbs = [];
+      let exerciseVerbs = [];
+      let selectedTenses = [];
+      function addChoices(id, names, name) {
+        const container = document.getElementById(id);
+        container.replaceChildren();
+        for (const [value, description] of Object.entries(names)) {
+          const label = document.createElement('label');
+          label.className = 'choice';
+          const input = document.createElement('input');
+          input.type = 'checkbox';
+          input.name = name;
+          input.value = value;
+          input.checked = value === (name === 'group' ? 'A' : 'present');
+          const text = document.createElement('span');
+          if (name === 'group') {
+            const title = document.createElement('strong');
+            title.textContent = value === 'SPECIAL' ? 'Особые' : value;
+            const hint = document.createElement('small');
+            hint.textContent = description;
+            text.append(title, hint);
+          } else {
+            const [title, greek] = description.split(' · ');
+            text.textContent = title;
+            const hint = document.createElement('small');
+            hint.textContent = greek;
+            hint.lang = 'el';
+            text.append(hint);
+          }
+          label.append(input, text);
+          container.append(label);
+        }
+      }
+      function updateSelection() {
+        const groups = [...document.querySelectorAll('input[name="group"]:checked')].map(input => input.value);
+        selectedTenses = [...document.querySelectorAll('input[name="tense"]:checked')].map(input => input.value);
+        exerciseVerbs = verbs.filter(verb => groups.includes(verb.omada.startsWith('PB') ? 'PB' : verb.omada) &&
+          selectedTenses.some(tense => verb.forms[tense]));
+        document.getElementById('begin').disabled = !exerciseVerbs.length;
+        document.getElementById('selection-status').textContent = !groups.length
+          ? 'Выберите хотя бы одну группу.' : !selectedTenses.length
+          ? 'Выберите хотя бы одно время.' : !exerciseVerbs.length
+          ? 'Для этого выбора нет доступных заданий. Измените группы или времена.'
+          : `Глаголов для тренировки: ${exerciseVerbs.length}`;
+      }
+      document.getElementById('selection-form').addEventListener('change', updateSelection);
+      document.getElementById('selection-form').addEventListener('submit', event => {
+        event.preventDefault();
+        updateSelection();
+        if (!exerciseVerbs.length) return;
+        currentVerb = null;
+        document.getElementById('setup').hidden = true;
+        document.getElementById('exercise').hidden = false;
+        nextExercise();
+        document.querySelector('#pronouns button').focus();
+      });
+      document.getElementById('change-selection').addEventListener('click', () => {
+        clearTimeout(arrangeTimer);
+        document.getElementById('exercise').hidden = true;
+        document.getElementById('setup').hidden = false;
+        document.title = 'Спряжения';
+        document.getElementById('setup-title').focus();
+      });
+      document.getElementById('retry').addEventListener('click', loadVerbs);
       let currentVerb = null;
       let pairs = [];
       function nextExercise() {
-        const candidates = verbs.filter(verb => verb.id !== currentVerb?.id);
-        currentVerb = shuffle(candidates.length ? candidates : verbs)[0];
-        const tense = shuffle(Object.keys(currentVerb.forms))[0];
+        const candidates = exerciseVerbs.filter(verb => verb.id !== currentVerb?.id);
+        currentVerb = shuffle(candidates.length ? candidates : exerciseVerbs)[0];
+        const tense = shuffle(Object.keys(currentVerb.forms).filter(tense => selectedTenses.includes(tense)))[0];
         // One recorded variant per person keeps identical cards interchangeable.
         pairs = pronouns.flatMap((pronoun, index) => {
           const variants = currentVerb.forms[tense][index];
@@ -192,8 +291,9 @@
         document.querySelector('#pronouns button').focus();
       });
       async function loadVerbs() {
-        const restart = document.getElementById('restart');
-        restart.disabled = true;
+        const retry = document.getElementById('retry');
+        retry.hidden = true;
+        document.getElementById('selection-status').textContent = 'Загрузка базы…';
         try {
           const response = await fetch('./data/verbs.json');
           if (!response.ok) throw new Error('Failed to load verbs');
@@ -210,16 +310,15 @@
           if (!verbs.length || data.person_order.join(',') !== '1sg,2sg,3sg,1pl,2pl,3pl') {
             throw new Error('Invalid verb data');
           }
-          restart.textContent = 'Перемешать и начать заново';
-          restart.onclick = null;
-          nextExercise();
+          addChoices('group-choices', groupNames, 'group');
+          addChoices('tense-choices', tenseNames, 'tense');
+          document.getElementById('selection-fields').disabled = false;
+          document.getElementById('tense-fields').disabled = false;
+          document.getElementById('restart').disabled = false;
+          updateSelection();
         } catch (error) {
-          document.getElementById('tense').textContent = 'База недоступна';
-          document.getElementById('message').textContent = 'Не удалось загрузить глаголы. Попробуйте ещё раз.';
-          restart.textContent = 'Повторить загрузку';
-          restart.onclick = loadVerbs;
-        } finally {
-          restart.disabled = false;
+          document.getElementById('selection-status').textContent = 'Не удалось загрузить глаголы. Попробуйте ещё раз.';
+          retry.hidden = false;
         }
       }
       loadVerbs();

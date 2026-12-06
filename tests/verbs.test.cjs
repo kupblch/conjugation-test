@@ -15,7 +15,7 @@ test('verb data has unique identifiers and valid person slots', () => {
   for (const verb of data.verbs) {
     assert.match(verb.id, /^[a-z0-9_]+$/);
     assert.ok(verb.translation_ru.trim());
-    assert.ok(['A', 'B1', 'B2', 'irregular'].includes(verb.omada));
+    assert.ok(['A', 'B1', 'B2', 'PA', 'PB1', 'PB2', 'PB3', 'PB4', 'SPECIAL'].includes(verb.omada));
     for (const [tense, slots] of Object.entries(verb.forms)) {
       assert.ok(['present', 'imperfect', 'aorist', 'future'].includes(tense));
       assert.equal(slots.length, 6, `${verb.lemma}: ${tense}`);
@@ -35,6 +35,32 @@ test('verb data has unique identifiers and valid person slots', () => {
   }
 });
 
+// Check every available person against a complete present-tense model.
+// A variant in a slot is sufficient: some entries retain forms from another model.
+test('every verb matches exactly one present-tense group', () => {
+  const special = new Set(['eimai', 'lego', 'pigaino', 'akouo', 'troo', 'klaio', 'kaio']);
+  const models = {
+    A: ['ω', 'εις', 'ει', '(ουμε|ομε)', 'ετε', '(ουν|ουνε)'],
+    B1: ['(αω|ω)', 'ας', '(αει|α)', '(αμε|ουμε)', 'ατε', '(αν|ανε|ουν|ουνε)'],
+    B2: ['ω', 'εις', 'ει', 'ουμε', 'ειτε', '(ουν|ουνε)'],
+    PA: ['ομαι', 'εσαι', 'εται', 'ομαστε', '(εστε|οσαστε)', 'ονται'],
+    PB1: ['ιεμαι', 'ιεσαι', 'ιεται', 'ιομαστε', '(ιεστε|ιοσαστε)', '(ιουνται|ιονται)'],
+    PB2: ['ουμαι', 'εισαι', 'ειται', 'ουμαστε', 'ειστε', 'ουνται'],
+    PB3: ['αμαι', 'ασαι', 'αται', '(ομαστε|ουμαστε)', '(αστε|οσαστε)', '(ουνται|ονται)'],
+    PB4: ['ωμαι', 'ασαι', 'αται', 'ομαστε', 'αστε', 'ωνται']
+  };
+  const plain = form => form.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  for (const verb of data.verbs) {
+    const matches = special.has(verb.id) ? ['SPECIAL'] : Object.entries(models)
+      .filter(([group]) => group !== 'B2' || verb.forms.present[2].some(form => /εί$/.test(form) || form === 'ζει'))
+      .filter(([, endings]) => verb.forms.present.every((variants, i) =>
+        !variants.length || variants.some(form => new RegExp(endings[i] + '$').test(plain(form)))))
+      .map(([group]) => group);
+    assert.deepEqual(matches, [verb.omada], verb.lemma);
+  }
+  assert.deepEqual([...special].sort(), data.verbs.filter(v => v.omada === 'SPECIAL').map(v => v.id).sort());
+});
+
 // Run the actual application script with a small DOM substitute.
 function app(verb) {
   const elements = new Map();
@@ -48,7 +74,7 @@ function app(verb) {
       setAttribute() {}, addEventListener() {}, focus() {},
       replaceChildren() { this.children = []; },
       getBoundingClientRect() { return { left: 0, right: 100, top: 0, height: 68 }; },
-      append(child) { child.parent = this; this.children.push(child); },
+      append(...children) { for (const child of children) { child.parent = this; this.children.push(child); } },
       remove() { this.parent.children = this.parent.children.filter(c => c !== this); },
       querySelectorAll() { return this.children; }
     };
@@ -60,7 +86,12 @@ function app(verb) {
     },
     createElement: element,
     createElementNS: element,
-    querySelectorAll: () => [],
+    querySelectorAll: selector => {
+      const name = selector.includes('name="group"') ? 'group' : selector.includes('name="tense"') ? 'tense' : null;
+      if (!name) return [];
+      return [...elements.values()].flatMap(el => el.children).flatMap(el => el.children)
+        .filter(el => el.name === name && el.checked);
+    },
     querySelector: () => element()
   };
   const context = vm.createContext({ document,
@@ -80,6 +111,11 @@ for (const [lemma, count] of [['συμβαίνω', 2], ['γίνομαι', 6]]) {
     for (const [tense, forms] of Object.entries(verb.forms)) {
       const { context, document, timers } = app({ ...verb, forms: { [tense]: forms } });
       await vm.runInContext('loadVerbs()', context);
+      vm.runInContext(`document.querySelectorAll('input[name="group"]:checked');
+        for (const id of ['group-choices', 'tense-choices']) {
+          for (const label of document.getElementById(id).children) label.children[0].checked = true;
+        }
+        updateSelection(); nextExercise();`, context);
       const get = id => document.getElementById(id);
       assert.equal(get('pronouns').children.length, count);
       assert.equal(get('forms').children.length, count);
@@ -119,3 +155,43 @@ for (const [lemma, count] of [['συμβαίνω', 2], ['γίνομαι', 6]]) {
     }
   });
 }
+
+
+test('setup waits for start and filters groups and available tenses', async () => {
+  const { context, document } = app(data.verbs[0]);
+  await vm.runInContext('loadVerbs()', context);
+  assert.equal(document.getElementById('pronouns').children.length, 0);
+  const groups = document.getElementById('group-choices').children.map(label => label.children[0]);
+  const tenses = document.getElementById('tense-choices').children.map(label => label.children[0]);
+  assert.equal(groups.length, 6);
+  assert.deepEqual(groups.filter(input => input.checked).map(input => input.value), ['A']);
+  assert.deepEqual(tenses.filter(input => input.checked).map(input => input.value), ['present']);
+  assert.equal(tenses.length, 4);
+  for (const input of groups) input.checked = false;
+  vm.runInContext('updateSelection()', context);
+  assert.equal(document.getElementById('begin').disabled, true);
+  groups.find(input => input.value === 'SPECIAL').checked = true;
+  for (const input of tenses) input.checked = input.value === 'aorist';
+  vm.runInContext('updateSelection()', context);
+  assert.equal(document.getElementById('begin').disabled, true);
+  tenses.find(input => input.value === 'present').checked = true;
+  vm.runInContext('updateSelection(); nextExercise()', context);
+  assert.equal(document.getElementById('begin').disabled, false);
+  assert.equal(document.getElementById('verb').textContent, 'είμαι');
+  assert.equal(document.getElementById('tense').textContent, 'Настоящее · Ενεστώτας');
+});
+
+
+test('PB checkbox includes each PB subgroup', async () => {
+  for (const group of ['PB1', 'PB2', 'PB3', 'PB4']) {
+    const verb = data.verbs.find(verb => verb.omada === group);
+    const { context, document } = app(verb);
+    await vm.runInContext('loadVerbs()', context);
+    for (const label of document.getElementById('group-choices').children) {
+      label.children[0].checked = label.children[0].value === 'PB';
+    }
+    vm.runInContext('updateSelection(); nextExercise()', context);
+    assert.equal(document.getElementById('begin').disabled, false);
+    assert.equal(document.getElementById('verb').textContent, verb.lemma);
+  }
+});
