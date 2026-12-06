@@ -11,9 +11,14 @@
       main { max-width: 560px; margin: auto; padding: max(32px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom)); }
       .eyebrow { color: #566580; font-size: .875rem; margin: 0 0 8px; }
       h1 { font-size: 2.5rem; margin: 0; letter-spacing: -.04em; }
+      .verb-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px; }
+      #show-translation { padding: 0; border: 0; background: none; color: #566580; font-size: .875rem; text-decoration: underline; }
+      #translation { color: #566580; }
       .subtitle { margin: 8px 0 24px; color: #566580; line-height: 1.5; }
       .progress { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: .9rem; }
-      .board { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .board { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+      #connections { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+      #connections path { fill: none; stroke: #77aa90; stroke-width: 2; stroke-linecap: round; }
       .column { display: grid; gap: 12px; align-content: start; }
       .label { font-size: .875rem; color: #566580; margin: 0 0 2px; }
       button { font: inherit; touch-action: manipulation; -webkit-tap-highlight-color: transparent; cursor: pointer; }
@@ -30,10 +35,15 @@
   <body>
     <main>
       <p class="eyebrow">НОВОГРЕЧЕСКИЙ · СПРЯЖЕНИЯ</p>
-      <h1 id="verb" lang="el">Спряжения</h1>
+      <div class="verb-heading">
+        <h1 id="verb" lang="el">Спряжения</h1>
+        <button id="show-translation" type="button" aria-controls="translation" aria-expanded="false" hidden>показать перевод</button>
+        <span id="translation" hidden></span>
+      </div>
       <p class="subtitle"><span id="tense">Загрузка базы…</span><br>Выберите две карточки, чтобы составить пару.</p>
       <div class="progress"><span>Найдите все пары</span><strong id="progress">0 / 6</strong></div>
       <div class="board">
+        <svg id="connections" aria-hidden="true"></svg>
         <div class="column" id="pronouns"><p class="label">Местоимения</p></div>
         <div class="column" id="forms"><p class="label">Формы глагола</p></div>
       </div>
@@ -62,12 +72,45 @@
           return variants.length ? [[pronoun, variants[0]]] : [];
         });
         document.getElementById('verb').textContent = currentVerb.lemma;
+        document.getElementById('translation').textContent = currentVerb.translation_ru;
+        document.getElementById('translation').hidden = true;
+        document.getElementById('show-translation').hidden = !currentVerb.translation_ru;
+        document.getElementById('show-translation').setAttribute('aria-expanded', 'false');
         document.getElementById('tense').textContent = tenseNames[tense];
         document.title = `Спряжения — ${currentVerb.lemma}`;
         start();
       }
       let selected = { pronouns: null, forms: null };
       let matched = 0;
+      let connections = [];
+      let arrangeTimer;
+      function arrangeMatchedPairs() {
+        for (const [pronoun, form] of connections) {
+          const order = pronouns.indexOf(pronoun.textContent) + 1;
+          pronoun.style.order = order;
+          form.style.order = order;
+        }
+        drawConnections();
+      }
+      function drawConnections() {
+        const svg = document.getElementById('connections');
+        svg.replaceChildren();
+        if (!connections.length) return;
+        const bounds = svg.getBoundingClientRect();
+        for (const [pronoun, form] of connections) {
+          const left = pronoun.getBoundingClientRect();
+          const right = form.getBoundingClientRect();
+          const x1 = left.right - bounds.left;
+          const y1 = left.top + left.height / 2 - bounds.top;
+          const x2 = right.left - bounds.left;
+          const y2 = right.top + right.height / 2 - bounds.top;
+          const middle = (x1 + x2) / 2;
+          const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', `M ${x1} ${y1} C ${middle} ${y1}, ${middle} ${y2}, ${x2} ${y2}`);
+          svg.append(path);
+        }
+      }
+      new ResizeObserver(drawConnections).observe(document.getElementById('connections'));
       function shuffle(items) {
         const result = [...items];
         for (let i = result.length - 1; i > 0; i--) {
@@ -96,8 +139,13 @@
           if (correct) item.disabled = true;
         }
         selected = { pronouns: null, forms: null };
-        if (correct) matched++;
+        if (correct) {
+          matched++;
+          connections.push([pronouns, forms]);
+          drawConnections();
+        }
         if (matched === pairs.length) {
+          arrangeTimer = setTimeout(arrangeMatchedPairs, 150);
           document.getElementById('restart').hidden = true;
           document.getElementById('next').hidden = false;
           document.getElementById('next').focus();
@@ -108,10 +156,13 @@
           : correct ? 'Верно! Найдите следующую пару.' : 'Эти карточки не подходят. Попробуйте ещё раз.';
       }
       function start() {
+        clearTimeout(arrangeTimer);
         document.getElementById('next').hidden = true;
         document.getElementById('restart').hidden = false;
         selected = { pronouns: null, forms: null };
         matched = 0;
+        connections = [];
+        drawConnections();
         for (const side of ['pronouns', 'forms']) {
           const column = document.getElementById(side);
           column.querySelectorAll('button').forEach(card => card.remove());
@@ -130,6 +181,11 @@
         document.getElementById('progress').textContent = `0 / ${pairs.length}`;
         document.getElementById('message').textContent = 'Выберите местоимение и форму глагола.';
       }
+      document.getElementById('show-translation').addEventListener('click', () => {
+        document.getElementById('translation').hidden = false;
+        document.getElementById('show-translation').hidden = true;
+        document.getElementById('show-translation').setAttribute('aria-expanded', 'true');
+      });
       document.getElementById('restart').addEventListener('click', () => { if (pairs.length) start(); });
       document.getElementById('next').addEventListener('click', () => {
         nextExercise();

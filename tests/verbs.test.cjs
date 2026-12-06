@@ -38,12 +38,16 @@ test('verb data has unique identifiers and valid person slots', () => {
 // Run the actual application script with a small DOM substitute.
 function app(verb) {
   const elements = new Map();
+  const timers = new Map();
+  let timerId = 0;
   function element() {
     const classes = new Set();
     return {
-      children: [], dataset: {}, hidden: false, disabled: false,
+      children: [], dataset: {}, style: {}, hidden: false, disabled: false,
       classList: { add: c => classes.add(c), remove: c => classes.delete(c) },
       setAttribute() {}, addEventListener() {}, focus() {},
+      replaceChildren() { this.children = []; },
+      getBoundingClientRect() { return { left: 0, right: 100, top: 0, height: 68 }; },
       append(child) { child.parent = this; this.children.push(child); },
       remove() { this.parent.children = this.parent.children.filter(c => c !== this); },
       querySelectorAll() { return this.children; }
@@ -55,14 +59,18 @@ function app(verb) {
       return elements.get(id);
     },
     createElement: element,
+    createElementNS: element,
     querySelectorAll: () => [],
     querySelector: () => element()
   };
-  const context = vm.createContext({ document, fetch: async () => ({ ok: true, json: async () => ({ ...data, verbs: [verb] }) }) });
+  const context = vm.createContext({ document,
+    setTimeout(callback) { timers.set(++timerId, callback); return timerId; },
+    clearTimeout(id) { timers.delete(id); },
+    ResizeObserver: class { observe() {} }, fetch: async () => ({ ok: true, json: async () => ({ ...data, verbs: [verb] }) }) });
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
   vm.runInContext(script.replace(/\s*loadVerbs\(\);\s*$/, ''), context);
-  return { context, elements, document };
+  return { context, elements, document, timers };
 }
 
 for (const [lemma, count] of [['συμβαίνω', 2], ['γίνομαι', 6]]) {
@@ -70,12 +78,17 @@ for (const [lemma, count] of [['συμβαίνω', 2], ['γίνομαι', 6]]) {
     const verb = data.verbs.find(v => v.lemma === lemma);
     // Exercise every tense, including the sparse past and future forms.
     for (const [tense, forms] of Object.entries(verb.forms)) {
-      const { context, document } = app({ ...verb, forms: { [tense]: forms } });
+      const { context, document, timers } = app({ ...verb, forms: { [tense]: forms } });
       await vm.runInContext('loadVerbs()', context);
       const get = id => document.getElementById(id);
       assert.equal(get('pronouns').children.length, count);
       assert.equal(get('forms').children.length, count);
       assert.equal(get('progress').textContent, `0 / ${count}`);
+      assert.equal(get('connections').children.length, 0);
+      context.pronounCard = get('pronouns').children[0];
+      context.formCard = get('forms').children.find(c => c.dataset.answer !== context.pronounCard.dataset.answer);
+      vm.runInContext("select(pronounCard, 'pronouns'); select(formCard, 'forms')", context);
+      assert.equal(get('connections').children.length, 0);
       for (const pronoun of get('pronouns').children) {
         const form = get('forms').children.find(c => !c.disabled && c.dataset.answer === pronoun.dataset.answer);
         context.pronounCard = pronoun;
@@ -83,9 +96,21 @@ for (const [lemma, count] of [['συμβαίνω', 2], ['γίνομαι', 6]]) {
         vm.runInContext("select(pronounCard, 'pronouns'); select(formCard, 'forms')", context);
       }
       assert.equal(get('progress').textContent, `${count} / ${count}`);
+      assert.equal(get('connections').children.length, count);
       assert.equal(get('next').hidden, false);
       assert.equal(get('restart').hidden, true);
+      assert.equal(timers.size, 1);
+      for (const callback of timers.values()) callback();
+      const standardPronouns = ['εγώ', 'εσύ', 'αυτός / αυτή / αυτό', 'εμείς', 'εσείς', 'αυτοί / αυτές / αυτά'];
+      const orderedPronouns = [...get('pronouns').children].sort((a, b) => a.style.order - b.style.order);
+      const orderedForms = [...get('forms').children].sort((a, b) => a.style.order - b.style.order);
+      assert.deepEqual(orderedPronouns.map(c => c.textContent), standardPronouns.filter((_, i) => forms[i].length));
+      assert.deepEqual(orderedForms.map(c => c.textContent), orderedPronouns.map(c => c.dataset.answer));
+      assert.equal(get('connections').children.length, count);
+      assert.ok(orderedForms.every(c => c.disabled));
       vm.runInContext('start()', context);
+      assert.equal(timers.size, 0);
+      assert.equal(get('connections').children.length, 0);
       assert.equal(get('progress').textContent, `0 / ${count}`);
       assert.equal(get('next').hidden, true);
       assert.ok(get('forms').children.every(c => !c.disabled));
