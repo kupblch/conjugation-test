@@ -1,0 +1,5231 @@
+{
+  "level": "A2",
+  "source": "A2-LEXILOGIO-ENG.pdf",
+  "spelling_options": {
+    "i": [
+      "ι",
+      "η",
+      "υ",
+      "ει",
+      "οι"
+    ],
+    "o": [
+      "ο",
+      "ω"
+    ]
+  },
+  "article_options": [
+    "ο",
+    "η",
+    "το",
+    "οι",
+    "τα"
+  ],
+  "topics": [
+    {
+      "topic_ru": "Документы и личные данные",
+      "words": [
+        {
+          "word": "αίτηση",
+          "translation_ru": "заявление",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 2
+        },
+        {
+          "word": "ονοματεπώνυμο",
+          "translation_ru": "имя и фамилия",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 10,
+              "answer": "υ",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 7
+        },
+        {
+          "word": "στοιχεία",
+          "translation_ru": "сведения, данные",
+          "articles": [
+            "τα"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 9
+        },
+        {
+          "word": "δικαιολογητικά",
+          "translation_ru": "подтверждающие документы",
+          "articles": [
+            "τα"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 13,
+          "source_page": 3
+        },
+        {
+          "word": "υπογραφή",
+          "translation_ru": "подпись",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 10
+        },
+        {
+          "word": "υπηρεσία",
+          "translation_ru": "служба, услуга",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 10
+        },
+        {
+          "word": "πιστοποιητικό",
+          "translation_ru": "сертификат, свидетельство",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "οι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 12,
+          "source_page": 8
+        },
+        {
+          "word": "συμπληρώνω",
+          "translation_ru": "заполнять",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 9
+        },
+        {
+          "word": "βεβαίωση",
+          "translation_ru": "справка, подтверждение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "αντίγραφο",
+          "translation_ru": "копия",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 2
+        },
+        {
+          "word": "φωτοτυπία",
+          "translation_ru": "ксерокопия",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "υ",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 10
+        },
+        {
+          "word": "δήλωση",
+          "translation_ru": "заявление, декларация",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 10
+        },
+        {
+          "word": "δηλώνω",
+          "translation_ru": "заявлять, декларировать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 3
+        },
+        {
+          "word": "δήμος",
+          "translation_ru": "муниципалитет",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        },
+        {
+          "word": "εγγραφή",
+          "translation_ru": "регистрация, запись",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 4
+        },
+        {
+          "word": "ιθαγένεια",
+          "translation_ru": "гражданство",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 5
+        },
+        {
+          "word": "βίζα",
+          "translation_ru": "виза",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        },
+        {
+          "word": "παράβολο",
+          "translation_ru": "административный сбор, госпошлина",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 7
+        },
+        {
+          "word": "παραμονή",
+          "translation_ru": "пребывание",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 7
+        },
+        {
+          "word": "διαμονή",
+          "translation_ru": "проживание, пребывание",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 3
+        },
+        {
+          "word": "άδεια",
+          "translation_ru": "разрешение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 2
+        },
+        {
+          "word": "άγαμος",
+          "translation_ru": "неженатый",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 2
+        },
+        {
+          "word": "σύζυγος",
+          "translation_ru": "супруг, супруга",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 9
+        },
+        {
+          "word": "διαζύγιο",
+          "translation_ru": "развод",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "γένος",
+          "translation_ru": "фамилия при рождении",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        }
+      ]
+    },
+    {
+      "topic_ru": "Поездки, транспорт и жильё в поездке",
+      "words": [
+        {
+          "word": "αναχωρώ",
+          "translation_ru": "отправляться, уезжать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "δρομολόγιο",
+          "translation_ru": "маршрут, рейс",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 4
+        },
+        {
+          "word": "συγκοινωνία",
+          "translation_ru": "общественный транспорт",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 9
+        },
+        {
+          "word": "ταξιδιώτης",
+          "translation_ru": "путешественник",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 9
+        },
+        {
+          "word": "καμπίνα",
+          "translation_ru": "каюта",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 5
+        },
+        {
+          "word": "κατάστρωμα",
+          "translation_ru": "палуба",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 5
+        },
+        {
+          "word": "αξιοθέατο",
+          "translation_ru": "достопримечательность",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "διανυκτέρευση",
+          "translation_ru": "ночёвка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 12,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 3
+        },
+        {
+          "word": "υποδοχή",
+          "translation_ru": "стойка регистрации",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 10
+        },
+        {
+          "word": "ημιδιατροφή",
+          "translation_ru": "полупансион",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 5
+        },
+        {
+          "word": "ακυρώνω",
+          "translation_ru": "отменять",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 2
+        },
+        {
+          "word": "αποβάθρα",
+          "translation_ru": "платформа",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 2
+        },
+        {
+          "word": "αποστολή",
+          "translation_ru": "отправка, пересылка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 2
+        },
+        {
+          "word": "αεροπορικός",
+          "translation_ru": "авиационный",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 2
+        },
+        {
+          "word": "απευθείας",
+          "translation_ru": "напрямую, без пересадки",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "όχημα",
+          "translation_ru": "транспортное средство",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 7
+        },
+        {
+          "word": "γέφυρα",
+          "translation_ru": "мост",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "υ",
+              "group": "i"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        },
+        {
+          "word": "μετακίνηση",
+          "translation_ru": "передвижение, перемещение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 6
+        },
+        {
+          "word": "μεταφορά",
+          "translation_ru": "перевозка, транспортировка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 6
+        },
+        {
+          "word": "διαδρομή",
+          "translation_ru": "маршрут, путь",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 3
+        },
+        {
+          "word": "επιβάτιδα",
+          "translation_ru": "пассажирка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 4
+        },
+        {
+          "word": "μηχανή",
+          "translation_ru": "двигатель",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 10
+        },
+        {
+          "word": "μηχανάκι",
+          "translation_ru": "мопед, небольшой мотоцикл",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 6
+        },
+        {
+          "word": "βλάβη",
+          "translation_ru": "поломка, неисправность",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 3
+        },
+        {
+          "word": "πινακίδα",
+          "translation_ru": "табличка, указатель, номерной знак",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 8
+        },
+        {
+          "word": "τροχόσπιτο",
+          "translation_ru": "дом на колёсах",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 10
+        },
+        {
+          "word": "ταχύπλοο",
+          "translation_ru": "скоростной катер",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 9
+        },
+        {
+          "word": "μνημείο",
+          "translation_ru": "памятник",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 6
+        },
+        {
+          "word": "σκηνή",
+          "translation_ru": "палатка, сцена",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 9
+        },
+        {
+          "word": "οδηγώ",
+          "translation_ru": "водить машину, вести",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "topic_ru": "Дом и бытовые дела",
+      "words": [
+        {
+          "word": "ενοικίαση",
+          "translation_ru": "аренда",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 4
+        },
+        {
+          "word": "ενοικιαστής",
+          "translation_ru": "арендатор",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 4
+        },
+        {
+          "word": "ιδιοκτήτρια",
+          "translation_ru": "владелица",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 5
+        },
+        {
+          "word": "κατοικώ",
+          "translation_ru": "проживать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 5
+        },
+        {
+          "word": "ανακαίνιση",
+          "translation_ru": "ремонт, обновление",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "διακόσμηση",
+          "translation_ru": "оформление, декор",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "επιπλώνω",
+          "translation_ru": "обставлять мебелью",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 4
+        },
+        {
+          "word": "ντουλάπι",
+          "translation_ru": "шкаф, шкафчик",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 7
+        },
+        {
+          "word": "ψυγείο",
+          "translation_ru": "холодильник",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 10
+        },
+        {
+          "word": "υδραυλικός",
+          "translation_ru": "сантехнический, гидравлический",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 10
+        },
+        {
+          "word": "τεχνικός",
+          "translation_ru": "техник, мастер",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 9
+        },
+        {
+          "word": "ανοίγω",
+          "translation_ru": "открывать, включать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 2
+        },
+        {
+          "word": "κλείνω",
+          "translation_ru": "закрывать, выключать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 5
+        },
+        {
+          "word": "σβήνω",
+          "translation_ru": "гасить, выключать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 8
+        },
+        {
+          "word": "γκαρσονιέρα",
+          "translation_ru": "квартира-студия",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 3
+        },
+        {
+          "word": "συγκάτοικος",
+          "translation_ru": "сосед или соседка по квартире",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 9
+        },
+        {
+          "word": "οικία",
+          "translation_ru": "дом, жилище",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 7
+        },
+        {
+          "word": "μπαλκονόπορτα",
+          "translation_ru": "балконная дверь",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 7
+        },
+        {
+          "word": "νεροχύτης",
+          "translation_ru": "кухонная мойка",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 7
+        },
+        {
+          "word": "πάτωμα",
+          "translation_ru": "пол",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 8
+        },
+        {
+          "word": "ταβάνι",
+          "translation_ru": "потолок",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 9
+        },
+        {
+          "word": "μαξιλάρι",
+          "translation_ru": "подушка",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 6
+        },
+        {
+          "word": "μαξιλαροθήκη",
+          "translation_ru": "наволочка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 6
+        },
+        {
+          "word": "σεντόνι",
+          "translation_ru": "простыня",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 8
+        },
+        {
+          "word": "βάψιμο",
+          "translation_ru": "покраска",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        },
+        {
+          "word": "σιδέρωμα",
+          "translation_ru": "глажка",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 8
+        },
+        {
+          "word": "άπλυτα",
+          "translation_ru": "грязное бельё",
+          "articles": [
+            "τα"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "υ",
+              "group": "i"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 2
+        },
+        {
+          "word": "άνοιγμα",
+          "translation_ru": "отверстие, проём",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 2
+        },
+        {
+          "word": "γυαλί",
+          "translation_ru": "стекло",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "φωτεινός",
+          "translation_ru": "светлый, яркий",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 10
+        },
+        {
+          "word": "φωτίζω",
+          "translation_ru": "освещать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 10
+        },
+        {
+          "word": "οικιακά",
+          "translation_ru": "домашние дела",
+          "articles": [
+            "τα"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 7
+        },
+        {
+          "word": "συνδέω",
+          "translation_ru": "подключать, соединять",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "topic_ru": "Здоровье и аптека",
+      "words": [
+        {
+          "word": "αλλεργία",
+          "translation_ru": "аллергия",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "αλοιφή",
+          "translation_ru": "мазь",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "αντιπυρετικό",
+          "translation_ru": "жаропонижающее",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 11,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 11,
+          "source_page": 2
+        },
+        {
+          "word": "παυσίπονο",
+          "translation_ru": "обезболивающее",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 8
+        },
+        {
+          "word": "κρυολόγημα",
+          "translation_ru": "простуда",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 6
+        },
+        {
+          "word": "θεραπεία",
+          "translation_ru": "лечение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 5
+        },
+        {
+          "word": "οδοντιατρείο",
+          "translation_ru": "стоматологический кабинет",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 7
+        },
+        {
+          "word": "φυσικοθεραπεία",
+          "translation_ru": "физиотерапия",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 12,
+          "source_page": 10
+        },
+        {
+          "word": "υγιεινά",
+          "translation_ru": "правильно, с пользой для здоровья (о питании)",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 10
+        },
+        {
+          "word": "ασθένεια",
+          "translation_ru": "болезнь",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 2
+        },
+        {
+          "word": "αντιβιοτικό",
+          "translation_ru": "антибиотик",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 2
+        },
+        {
+          "word": "βιταμίνη",
+          "translation_ru": "витамин",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 3
+        },
+        {
+          "word": "συνάχι",
+          "translation_ru": "насморк",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 9
+        },
+        {
+          "word": "γύψος",
+          "translation_ru": "гипс, гипсовая повязка",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        },
+        {
+          "word": "χειρουργός",
+          "translation_ru": "хирург",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 10
+        },
+        {
+          "word": "δερματολόγος",
+          "translation_ru": "дерматолог",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 10,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 3
+        },
+        {
+          "word": "ακτινολόγος",
+          "translation_ru": "врач-рентгенолог",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 2
+        },
+        {
+          "word": "αντηλιακό",
+          "translation_ru": "солнцезащитное средство",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 2
+        },
+        {
+          "word": "άθλημα",
+          "translation_ru": "вид спорта",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 2
+        },
+        {
+          "word": "αθλητισμός",
+          "translation_ru": "спорт",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 2
+        },
+        {
+          "word": "γυμνασμένος",
+          "translation_ru": "в хорошей физической форме, тренированный",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 3
+        },
+        {
+          "word": "αντοχή",
+          "translation_ru": "выносливость",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "αδυνατίζω",
+          "translation_ru": "худеть",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "μειώνω",
+          "translation_ru": "уменьшать, сокращать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 6
+        },
+        {
+          "word": "αποφεύγω",
+          "translation_ru": "избегать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        }
+      ]
+    },
+    {
+      "topic_ru": "Покупки и оплата",
+      "words": [
+        {
+          "word": "προσφορά",
+          "translation_ru": "предложение, акция",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 8
+        },
+        {
+          "word": "οικονομικός",
+          "translation_ru": "экономичный, недорогой",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 7
+        },
+        {
+          "word": "οικονομίες",
+          "translation_ru": "сбережения",
+          "articles": [
+            "οι"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 7
+        },
+        {
+          "word": "επιλογή",
+          "translation_ru": "выбор",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 4
+        },
+        {
+          "word": "ανταλλαγή",
+          "translation_ru": "обмен",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 8,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 2
+        },
+        {
+          "word": "εξοφλώ",
+          "translation_ru": "оплачивать полностью",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 4
+        },
+        {
+          "word": "βιβλιοπωλείο",
+          "translation_ru": "книжный магазин",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 3
+        },
+        {
+          "word": "ανθοπωλείο",
+          "translation_ru": "цветочный магазин",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 2
+        },
+        {
+          "word": "κρεοπωλείο",
+          "translation_ru": "мясная лавка",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 6
+        },
+        {
+          "word": "εγγύηση",
+          "translation_ru": "гарантия",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 4
+        },
+        {
+          "word": "συμβόλαιο",
+          "translation_ru": "договор, контракт",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 9
+        },
+        {
+          "word": "συμφέρει",
+          "translation_ru": "это выгодно",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 9
+        },
+        {
+          "word": "καταναλωτής",
+          "translation_ru": "потребитель",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 5
+        },
+        {
+          "word": "συναλλαγή",
+          "translation_ru": "сделка, операция",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 9
+        },
+        {
+          "word": "συσκευασία",
+          "translation_ru": "упаковка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 9
+        },
+        {
+          "word": "οδηγία",
+          "translation_ru": "инструкция, указание",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 7
+        },
+        {
+          "word": "ανταλλακτικό",
+          "translation_ru": "запчасть",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 9,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 11,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 11,
+          "source_page": 2
+        },
+        {
+          "word": "αξίζω",
+          "translation_ru": "стоить, заслуживать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 2
+        },
+        {
+          "word": "ακριβά",
+          "translation_ru": "дорого",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "υλικό",
+          "translation_ru": "материал",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 10
+        },
+        {
+          "word": "βαμβάκι",
+          "translation_ru": "хлопок",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "δαχτυλίδι",
+          "translation_ru": "кольцо",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 3
+        },
+        {
+          "word": "βραχιόλι",
+          "translation_ru": "браслет",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 3
+        },
+        {
+          "word": "καλλυντικό",
+          "translation_ru": "косметическое средство",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 5
+        },
+        {
+          "word": "πουκαμίσα",
+          "translation_ru": "блузка, длинная рубашка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 8
+        },
+        {
+          "word": "σανδάλι",
+          "translation_ru": "сандалия",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 8
+        },
+        {
+          "word": "σοκολάτα",
+          "translation_ru": "шоколад",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 9
+        },
+        {
+          "word": "πορτοκάλι",
+          "translation_ru": "апельсин",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 8
+        },
+        {
+          "word": "γεύση",
+          "translation_ru": "вкус",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 3
+        },
+        {
+          "word": "παραλαβή",
+          "translation_ru": "получение товара",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "topic_ru": "Учёба и работа",
+      "words": [
+        {
+          "word": "εργασία",
+          "translation_ru": "работа",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 4
+        },
+        {
+          "word": "συνέντευξη",
+          "translation_ru": "собеседование, интервью",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 9
+        },
+        {
+          "word": "συνεργασία",
+          "translation_ru": "сотрудничество",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 9
+        },
+        {
+          "word": "συμφωνητικό",
+          "translation_ru": "письменное соглашение, договор",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 9
+        },
+        {
+          "word": "υποχρέωση",
+          "translation_ru": "обязанность",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 10
+        },
+        {
+          "word": "εκπαίδευση",
+          "translation_ru": "образование, обучение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 10
+        },
+        {
+          "word": "σχολή",
+          "translation_ru": "факультет, учебное заведение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 9
+        },
+        {
+          "word": "νηπιαγωγείο",
+          "translation_ru": "детский сад",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 7
+        },
+        {
+          "word": "απόφοιτος",
+          "translation_ru": "выпускник, выпускница",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 2
+        },
+        {
+          "word": "συμφοιτητής",
+          "translation_ru": "сокурсник",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 9
+        },
+        {
+          "word": "επιτυχία",
+          "translation_ru": "успех",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 4
+        },
+        {
+          "word": "σημειώνω",
+          "translation_ru": "записывать, отмечать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 8
+        },
+        {
+          "word": "απολυτήριο",
+          "translation_ru": "школьный аттестат",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "απουσιάζω",
+          "translation_ru": "отсутствовать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "διαγώνισμα",
+          "translation_ru": "контрольная работа",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "ανάγνωση",
+          "translation_ru": "чтение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 2
+        },
+        {
+          "word": "γραφή",
+          "translation_ru": "письмо, написание",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "παράδειγμα",
+          "translation_ru": "пример",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 7
+        },
+        {
+          "word": "αποτέλεσμα",
+          "translation_ru": "результат",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 2
+        },
+        {
+          "word": "βαθμός",
+          "translation_ru": "оценка, степень, градус",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "απορία",
+          "translation_ru": "вопрос, недоумение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 2
+        },
+        {
+          "word": "οκτάωρο",
+          "translation_ru": "восьмичасовой рабочий день",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 7
+        },
+        {
+          "word": "εισόδημα",
+          "translation_ru": "доход",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 4
+        },
+        {
+          "word": "αμοιβή",
+          "translation_ru": "вознаграждение, оплата",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "απεργία",
+          "translation_ru": "забастовка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "απεργώ",
+          "translation_ru": "бастовать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "απασχόληση",
+          "translation_ru": "занятость",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "απασχολημένος",
+          "translation_ru": "занятой",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 11,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 2
+        },
+        {
+          "word": "ειδικός",
+          "translation_ru": "специалист",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 4
+        },
+        {
+          "word": "προϊστάμενος",
+          "translation_ru": "начальник, руководитель",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 10,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 8
+        },
+        {
+          "word": "συνεργάτης",
+          "translation_ru": "коллега, сотрудник",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 9
+        },
+        {
+          "word": "καθημερινά",
+          "translation_ru": "ежедневно",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 5
+        },
+        {
+          "word": "χρησιμοποιώ",
+          "translation_ru": "использовать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "topic_ru": "Погода и природа",
+      "words": [
+        {
+          "word": "καταιγίδα",
+          "translation_ru": "гроза, буря",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 5
+        },
+        {
+          "word": "καύσωνας",
+          "translation_ru": "сильная жара",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 5
+        },
+        {
+          "word": "ηλιοφάνεια",
+          "translation_ru": "солнечная погода",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 5
+        },
+        {
+          "word": "ήλιος",
+          "translation_ru": "солнце",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 5
+        },
+        {
+          "word": "υγρός",
+          "translation_ru": "влажный",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 10
+        },
+        {
+          "word": "ψιχαλίζει",
+          "translation_ru": "моросит",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 10
+        },
+        {
+          "word": "χειμερινός",
+          "translation_ru": "зимний",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 8,
+          "source_page": 10
+        },
+        {
+          "word": "φθινοπωρινός",
+          "translation_ru": "осенний",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 10
+        },
+        {
+          "word": "ανοιξιάτικος",
+          "translation_ru": "весенний",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 10,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "βόρειος",
+          "translation_ru": "северный",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        },
+        {
+          "word": "ανατολή",
+          "translation_ru": "восход солнца, восток",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "καλοκαιρινός",
+          "translation_ru": "летний",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 10,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 10,
+          "source_page": 5
+        },
+        {
+          "word": "αυριανός",
+          "translation_ru": "завтрашний",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 3
+        },
+        {
+          "word": "ορίζοντας",
+          "translation_ru": "горизонт",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 7
+        },
+        {
+          "word": "εποχή",
+          "translation_ru": "время года, период",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 4
+        },
+        {
+          "word": "βοριάς",
+          "translation_ru": "северный ветер",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "νοτιάς",
+          "translation_ru": "южный ветер",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 7
+        },
+        {
+          "word": "παγωνιά",
+          "translation_ru": "мороз",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 7
+        },
+        {
+          "word": "παγώνω",
+          "translation_ru": "замерзать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 7
+        },
+        {
+          "word": "κρυώνω",
+          "translation_ru": "мёрзнуть",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 6
+        },
+        {
+          "word": "βραδιάζει",
+          "translation_ru": "вечереет",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 3
+        },
+        {
+          "word": "ανατέλλω",
+          "translation_ru": "восходить",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 2
+        },
+        {
+          "word": "άμμος",
+          "translation_ru": "песок",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 0,
+          "source_page": 2
+        },
+        {
+          "word": "ακτή",
+          "translation_ru": "берег, побережье",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 2
+        },
+        {
+          "word": "ανακύκλωση",
+          "translation_ru": "переработка отходов",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 2
+        },
+        {
+          "word": "οικολογικός",
+          "translation_ru": "экологический",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "topic_ru": "Общение, досуг и медиа",
+      "words": [
+        {
+          "word": "ανησυχώ",
+          "translation_ru": "беспокоиться",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 2
+        },
+        {
+          "word": "διαφωνώ",
+          "translation_ru": "не соглашаться",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 3
+        },
+        {
+          "word": "ειδοποιώ",
+          "translation_ru": "сообщать, уведомлять",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 4
+        },
+        {
+          "word": "συγγνώμη",
+          "translation_ru": "извинение, просьба о прощении",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 10
+        },
+        {
+          "word": "συνήθεια",
+          "translation_ru": "привычка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 9
+        },
+        {
+          "word": "εκδήλωση",
+          "translation_ru": "мероприятие",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 4
+        },
+        {
+          "word": "συναυλία",
+          "translation_ru": "концерт",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 9
+        },
+        {
+          "word": "ηθοποιός",
+          "translation_ru": "актёр, актриса",
+          "articles": [
+            "ο",
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 0,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 4
+        },
+        {
+          "word": "κωμωδία",
+          "translation_ru": "комедия",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 3,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 5,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 6
+        },
+        {
+          "word": "ντοκιμαντέρ",
+          "translation_ru": "документальный фильм",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 7
+        },
+        {
+          "word": "αλήθεια",
+          "translation_ru": "правда",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ει",
+              "group": "i"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 2
+        },
+        {
+          "word": "γνώμη",
+          "translation_ru": "мнение",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 3
+        },
+        {
+          "word": "γνωρίζομαι",
+          "translation_ru": "знакомиться",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "γνωριμία",
+          "translation_ru": "знакомство",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ω",
+              "group": "o"
+            },
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 3
+        },
+        {
+          "word": "συμβουλή",
+          "translation_ru": "совет",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 7,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 9
+        },
+        {
+          "word": "παράπονο",
+          "translation_ru": "жалоба",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 7
+        },
+        {
+          "word": "φιλία",
+          "translation_ru": "дружба",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 3,
+          "source_page": 10
+        },
+        {
+          "word": "φιλοξενία",
+          "translation_ru": "гостеприимство",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 7,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 7,
+          "source_page": 10
+        },
+        {
+          "word": "αμφιβάλλω",
+          "translation_ru": "сомневаться",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 8,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 2
+        },
+        {
+          "word": "χειροκροτώ",
+          "translation_ru": "аплодировать",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 10
+        },
+        {
+          "word": "δανείζω",
+          "translation_ru": "давать взаймы",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 3,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ω",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 3
+        },
+        {
+          "word": "βίντεο",
+          "translation_ru": "видео",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 5,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 1,
+          "source_page": 3
+        },
+        {
+          "word": "μουσική",
+          "translation_ru": "музыка",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 7
+        },
+        {
+          "word": "αφίσα",
+          "translation_ru": "афиша, плакат",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 2,
+          "source_page": 3
+        },
+        {
+          "word": "βραβείο",
+          "translation_ru": "награда, премия",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 4,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 5,
+          "source_page": 3
+        },
+        {
+          "word": "κοινό",
+          "translation_ru": "публика, аудитория",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "οι",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 4,
+          "source_page": 5
+        },
+        {
+          "word": "σκηνοθέτης",
+          "translation_ru": "режиссёр",
+          "articles": [
+            "ο"
+          ],
+          "spelling_slots": [
+            {
+              "start": 2,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 8,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 9
+        },
+        {
+          "word": "τηλεπαιχνίδι",
+          "translation_ru": "телевикторина",
+          "articles": [
+            "το"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 11,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 9
+        },
+        {
+          "word": "παρουσίαση",
+          "translation_ru": "презентация, представление",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 6,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 9,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 8
+        },
+        {
+          "word": "συλλογή",
+          "translation_ru": "коллекция, собрание",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "υ",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 6,
+              "answer": "η",
+              "group": "i"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 9
+        },
+        {
+          "word": "χειροτεχνία",
+          "translation_ru": "рукоделие",
+          "articles": [
+            "η"
+          ],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "ει",
+              "group": "i"
+            },
+            {
+              "start": 4,
+              "answer": "ο",
+              "group": "o"
+            },
+            {
+              "start": 9,
+              "answer": "ι",
+              "group": "i"
+            }
+          ],
+          "stress_index": 9,
+          "source_page": 10
+        },
+        {
+          "word": "ψηφιακός",
+          "translation_ru": "цифровой",
+          "articles": [],
+          "spelling_slots": [
+            {
+              "start": 1,
+              "answer": "η",
+              "group": "i"
+            },
+            {
+              "start": 3,
+              "answer": "ι",
+              "group": "i"
+            },
+            {
+              "start": 6,
+              "answer": "ο",
+              "group": "o"
+            }
+          ],
+          "stress_index": 6,
+          "source_page": 10
+        }
+      ]
+    }
+  ]
+}

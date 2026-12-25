@@ -98,7 +98,7 @@ function app(verb) {
     setTimeout(callback) { timers.set(++timerId, callback); return timerId; },
     clearTimeout(id) { timers.delete(id); },
     ResizeObserver: class { observe() {} }, fetch: async () => ({ ok: true, json: async () => ({ ...data, verbs: [verb] }) }) });
-  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const html = fs.readFileSync(path.join(root, 'conjugations.html'), 'utf8');
   const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
   vm.runInContext(script.replace(/\s*loadVerbs\(\);\s*$/, ''), context);
   return { context, elements, document, timers };

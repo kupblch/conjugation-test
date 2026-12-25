@@ -28,7 +28,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir _site
-          cp index.html _site/
+          cp index.html conjugations.html letters.html styles.css letters.css letters.js _site/
           cp -R data _site/
       - name: Upload site
         uses: actions/upload-pages-artifact@v3

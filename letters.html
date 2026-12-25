@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4fb">
+    <title>Буквы и ударения · Новогреческий</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./letters.css?v=inline-menu">
+    <script defer src="./letters.js?v=inline-menu"></script>
+  </head>
+  <body class="letters-page">
+    <main class="letters-shell">
+      <a class="letters-back" href="./"><span aria-hidden="true">←</span> К выбору режима</a>
+      <header class="letters-header">
+        <p class="letters-kicker">Новогреческий <span aria-hidden="true">·</span> A2</p>
+        <h1>Буквы и ударения</h1>
+      </header>
+
+      <section id="letters-loading" class="letters-card letters-loading" aria-label="Загрузка тренировки">
+        <p id="letters-load-status" role="status">Загружаем слова…</p>
+        <button id="letters-retry" class="letters-primary" type="button" hidden>Повторить загрузку</button>
+      </section>
+
+      <section id="letters-exercise" aria-label="Тренировка" hidden>
+        <div class="letters-overview">
+          <div class="letters-progress-label">
+            <span id="letters-count"></span>
+            <span id="letters-review" hidden>Повторение</span>
+          </div>
+          <progress id="letters-progress" value="0" max="12" aria-label="Прогресс тренировки"></progress>
+        </div>
+
+        <div class="letters-card">
+          <ol class="letters-steps" aria-label="Шаги задания">
+            <li id="letters-step-spelling"><span aria-hidden="true">1</span> Буквы</li>
+            <li id="letters-step-stress"><span aria-hidden="true">2</span> Ударение</li>
+            <li id="letters-step-article"><span aria-hidden="true">3</span> Артикль</li>
+          </ol>
+
+          <div class="letters-prompt">
+            <p id="letters-topic" class="letters-topic"></p>
+            <h2 id="letters-instruction" tabindex="-1"></h2>
+          </div>
+          <div class="letters-word-panel">
+            <div class="letters-word" id="letters-word" lang="el" role="group" aria-label="Греческое слово"></div>
+          </div>
+
+          <div id="letters-choices" class="letters-choices">
+            <p id="letters-options-label" class="letters-options-label"></p>
+            <div id="letters-options" class="letters-options" lang="el" role="group" aria-labelledby="letters-options-label"></div>
+          </div>
+
+          <div class="letters-feedback" aria-live="polite" aria-atomic="true">
+            <p id="letters-message" class="letters-message"></p>
+            <p id="letters-translation" class="letters-translation" hidden></p>
+          </div>
+          <button id="letters-next" class="letters-primary" type="button" hidden>Дальше <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section id="letters-summary" class="letters-card letters-summary" aria-labelledby="letters-summary-title" hidden>
+        <h2 id="letters-summary-title" tabindex="-1">Тренировка завершена</h2>
+        <dl class="letters-stats">
+          <div><dt>Слов в тренировке</dt><dd id="letters-total"></dd></div>
+          <div><dt>С первой попытки</dt><dd id="letters-first-try"></dd></div>
+          <div><dt>Повторено</dt><dd id="letters-repeated"></dd></div>
+        </dl>
+        <button id="letters-restart" class="letters-primary" type="button">Новая тренировка</button>
+      </section>
+      <noscript><p>Для тренировки включите JavaScript.</p></noscript>
+    </main>
+  </body>
+</html>
