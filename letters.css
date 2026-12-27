@@ -195,7 +195,6 @@
   transform: translateY(-2px) rotate(45deg);
 }
 
-.letters-page .letters-slot-i { width: max(43px, 1.5em); }
 .letters-page .letters-slot:hover,
 .letters-dropdown[open] .letters-slot { border-color: var(--accent); }
 .letters-page .letters-slot.is-correct { border-color: #9dc8b0; color: var(--green); background-color: var(--green-soft); }

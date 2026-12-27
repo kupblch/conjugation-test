@@ -1,9 +1,7 @@
 'use strict';
 
-const sessionSize = 12;
 const reviewGap = 3;
 const vowels = new Set('αεηιουωϊϋ');
-const groupLabels = { i: '«и»', o: '«о»' };
 
 const ui = {};
 for (const name of [
@@ -82,21 +80,22 @@ function updateSteps() {
   });
 }
 
-function makeSlot(slot, index) {
+function makeSlot(index) {
+  const options = spellingOptions[entry.group];
   const dropdown = document.createElement('details');
   dropdown.className = 'letters-dropdown';
   dropdown.setAttribute('name', 'letters-spelling');
 
   const trigger = document.createElement('summary');
-  trigger.className = `letters-slot letters-slot-${slot.group}`;
+  trigger.className = 'letters-slot';
   trigger.textContent = '–';
-  const label = `Пропуск ${index + 1}, звук ${groupLabels[slot.group]}`;
+  const label = `Пропуск ${index + 1}, ${options.join(' или ')}`;
   trigger.setAttribute('aria-label', label);
   trigger.addEventListener('click', () => closeDropdowns(dropdown));
 
   const menu = document.createElement('div');
   menu.className = 'letters-dropdown-options';
-  for (const letter of spellingOptions[slot.group]) {
+  for (const letter of options) {
     menu.append(makeButton(letter, 'letters-dropdown-option', () => {
       trigger.textContent = letter;
       trigger.setAttribute('aria-label', `${label}, выбрано ${letter}`);
@@ -132,7 +131,7 @@ function updateWord() {
     let cursor = 0;
     slots.forEach((slot, index) => {
       parts.append(plainWord.slice(cursor, slot.start));
-      parts.append(makeSlot(slot, index));
+      parts.append(makeSlot(index));
       cursor = slot.start + slot.answer.length;
     });
     parts.append(plainWord.slice(cursor));
@@ -245,11 +244,11 @@ function chooseArticle(article) {
 }
 
 function showResult() {
-  if (queue[position].review) {
-    repeated++;
-  } else if (hadError) {
+  const card = queue[position];
+  if (card.review) repeated++;
+  if (hadError) {
     queue.splice(position + reviewGap + 1, 0, { entry, review: true });
-  } else {
+  } else if (!card.review) {
     firstTry++;
   }
   jumpToPhase('result', 'Верно!', 'Перевод');
@@ -275,13 +274,14 @@ function showCard(moveFocus) {
   ui.translation.hidden = true;
   ui.translation.textContent = '';
   ui.next.hidden = true;
-  jumpToPhase('spelling', 'Заполните пропуски', 'Нажмите на пропуск, чтобы выбрать буквы.');
+  const pair = spellingOptions[entry.group].join(' или ');
+  jumpToPhase('spelling', `Выберите ${pair}`, 'Нажмите на пропуск, чтобы выбрать букву.');
   updateProgress();
   if (moveFocus) ui.instruction.focus({ preventScroll: true });
 }
 
 function startSession(moveFocus = false) {
-  queue = shuffle(bank).slice(0, sessionSize).map(entry => ({ entry, review: false }));
+  queue = shuffle(bank).map(entry => ({ entry, review: false }));
   sessionLength = queue.length;
   position = 0;
   firstTry = 0;
@@ -306,16 +306,28 @@ function advance() {
   ui['summary-title'].focus({ preventScroll: true });
 }
 
+function buildCards(data) {
+  const groups = Object.keys(data.spelling_options);
+  return data.topics.flatMap(({ topic_ru, words }) => words.flatMap(word => {
+    const cards = [];
+    for (const group of groups) {
+      const slots = word.spelling_slots.filter(slot => slot.group === group);
+      if (slots.length) cards.push({ ...word, topic: topic_ru, group, spelling_slots: slots });
+    }
+    return cards;
+  }));
+}
+
 async function loadWords() {
   ui['load-status'].textContent = 'Загружаем слова…';
   ui.retry.hidden = true;
   try {
-    const response = await fetch('./data/a2-spelling-words.json');
+    const response = await fetch('./data/a2-spelling-words.json?v=letter-pairs');
     if (!response.ok) throw new Error('Dictionary unavailable');
     const data = await response.json();
     spellingOptions = data.spelling_options;
     articleOptions = data.article_options;
-    bank = data.topics.flatMap(({ topic_ru, words }) => words.map(word => ({ ...word, topic: topic_ru })));
+    bank = buildCards(data);
     if (!bank.length) throw new Error('Dictionary is empty');
     startSession();
     ui.loading.hidden = true;

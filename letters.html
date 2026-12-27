@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#f5f4fb">
     <title>Буквы и ударения · Новогреческий</title>
     <link rel="stylesheet" href="./styles.css">
-    <link rel="stylesheet" href="./letters.css?v=inline-menu">
-    <script defer src="./letters.js?v=inline-menu"></script>
+    <link rel="stylesheet" href="./letters.css?v=letter-pairs">
+    <script defer src="./letters.js?v=full-session"></script>
   </head>
   <body class="letters-page">
     <main class="letters-shell">
@@ -28,7 +28,7 @@
             <span id="letters-count"></span>
             <span id="letters-review" hidden>Повторение</span>
           </div>
-          <progress id="letters-progress" value="0" max="12" aria-label="Прогресс тренировки"></progress>
+          <progress id="letters-progress" value="0" aria-label="Прогресс тренировки"></progress>
         </div>
 
         <div class="letters-card">
@@ -62,9 +62,9 @@
       <section id="letters-summary" class="letters-card letters-summary" aria-labelledby="letters-summary-title" hidden>
         <h2 id="letters-summary-title" tabindex="-1">Тренировка завершена</h2>
         <dl class="letters-stats">
-          <div><dt>Слов в тренировке</dt><dd id="letters-total"></dd></div>
+          <div><dt>Карточек в тренировке</dt><dd id="letters-total"></dd></div>
           <div><dt>С первой попытки</dt><dd id="letters-first-try"></dd></div>
-          <div><dt>Повторено</dt><dd id="letters-repeated"></dd></div>
+          <div><dt>Повторных карточек</dt><dd id="letters-repeated"></dd></div>
         </dl>
         <button id="letters-restart" class="letters-primary" type="button">Новая тренировка</button>
       </section>
